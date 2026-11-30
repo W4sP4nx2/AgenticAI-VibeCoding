@@ -114,11 +114,13 @@ Learn systematic debugging of AI-generated code. Session X covers four reasons A
 
 ### Session XII: Context Engineering & Large Codebases
 
-**Presenter:** Ekoko Clesh (Mozambique) · **Date:** November 25, 2026
+**Presenter:** Ekoko Clesh  · **Date:** November 25, 2026
 
 Practical hands-on lab on making AI agents work effectively in real software projects. Learn to map repositories, write effective agent instructions, review AI-generated code safely, and use reusable project rules (agents.md). Includes real example of building a task manager web application.
 
 [Session XII Summary](Session_Summaries/Session-XII_Context-Engineering-Large-Codebases.md){.btn .btn-primary target="_blank"}
+
+[GitHub Repository](https://github.com/Ekoko-Clesh/context-engineering-large-codebases){.btn .btn-primary target="_blank"}
 
 ### Class 9: AI-First SDLC: Deployment & Operations
 
