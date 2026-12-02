@@ -122,23 +122,36 @@ Practical hands-on lab on making AI agents work effectively in real software pro
 
 [GitHub Repository](https://github.com/Ekoko-Clesh/context-engineering-large-codebases){.btn .btn-primary target="_blank"}
 
-### Class 9: AI-First SDLC: Deployment & Operations
+### Session XIII: Practical Context Engineering Lab
 
-**Presenter:** Seth Odhiambo, **Date:** December 01st and 2nd, 2026
+**Presenter:** Ekoko Clesh · **Date:** November 30, 2026
 
-How effectively softwares have been deployed and how the LLM can help software developers, builders and general public to make it robust for cybersecurity safety. Seth will show different operations used on daily basis that can help with students engaging on the topics of Agentic AI and Vibe Coding to proceed with the right path and tools.
+Live hands-on problem-solving session. Debug a real application (Task Manager), write clear task briefs using the four-part framework, and work with AI agents to fix the bug. Learn the complete workflow from understanding code to verifying solutions work correctly.
+
+[Session XIII Summary](Session_Summaries/Session-XIII_Practical-Context-Engineering-Lab.md){.btn .btn-primary target="_blank"}
+
+### Session XIV: AI-First SDLC - Deployment & Operations
+
+**Presenter:** Seth Odhiambo Onyango (Nairobi, Kenya) · **Date:** December 1, 2026
+
+Comprehensive framework for taking AI systems from prototype to reliable production service. Learn the AI-first SDLC, voice agent architecture, three required environments, responsible release processes, failure handling, security practices, monitoring strategies, and decision-making frameworks. Includes real incident case study and practical patterns.
+
+[Session XIV Summary](Session_Summaries/Session-XIV_AI-First-SDLC-Deployment-Operations.md){.btn .btn-primary target="_blank"}
 
 [Presentation](materials/AI_First_SDLC_Presentation_Seth_Odiambo.pdf){.btn .btn-primary target="_blank"}
 
 [Notebook](materials/Seth_real_llm_monitoring_lab.ipynb_Seth){.btn .btn-primary target="_blank"}
 
-### Class 10: Capstone: Building an Autonomous Micro-Product
+[Google Colab](https://colab.research.google.com/drive/1o4QXM8OcxdkEbBdflrA_tHuESqo_UYYA){.btn .btn-primary target="_blank"}
+
+
+### Session XV: Capstone: Building an Autonomous Micro-Product
 
 **Presenter:** Serra Tosun, **Status:** Confirmed **Roadmap session:** S6
 
 Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
 
-### Class 11: Practical Applications and Use Cases
+### Session XVI: Practical Applications and Use Cases
 
 **Presenter:** Nouran Mansour, **Status:** Confirmed **Roadmap session:** S6
 

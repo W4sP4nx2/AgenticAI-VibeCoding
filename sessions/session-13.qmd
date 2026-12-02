@@ -1,0 +1,26 @@
+---
+title: "Session XIII: Practical Context Engineering Lab"
+---
+
+[← All session summaries](../sessions.qmd) · [← Previous: Session XII](session-12.qmd) · [Next: Session XIV →](session-14.qmd)
+
+**Date:** November 30, 2026 at 15:45 UTC · **Presenter:** Ekoko Clesh · **Type:** Hands-On Lab (1 hour 19 minutes)
+
+## What we covered
+
+- **Setting up the Task Manager demo** - Clone, navigate, run pytest
+- **Understanding the bug** - Whitespace-only titles are accepted (bad)
+- **Four-part task framework** - Goal, Context, Constraint, Done When
+- **Code investigation** - Reading services.py, validator.py, test_services.py
+- **Bad vs. good prompts** - Vague instructions vs. clear task briefs
+- **AI agent workflow** - Plan first (approval) → Implement → Test
+- **Code review** - Verify only necessary files changed, tests pass
+- **Practical workflow** - Setup → Understand → Plan → Execute → Verify
+
+## Key insight
+
+> Clear instructions = small, focused changes. Vague instructions = unpredictable results. Write task briefs like you're hiring someone: be specific about goal, context, constraints, and success criteria.
+
+::: {.recording-cta}
+[Watch the recording](https://drive.google.com/drive/folders/1V61sL0zoUn0w0_hpfqACW8BueSjfsFl_?usp=sharing){.btn .btn-primary .btn-lg target="_blank"}
+:::

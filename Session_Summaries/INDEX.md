@@ -285,6 +285,59 @@ This index provides quick navigation to all session summaries, including date, t
 
 * * *
 
+### **Session XIII: Practical Context Engineering Lab**
+📅 **November 30, 2026 at 15:45 (UTC)**  
+👨‍🏫 **Presenter:** Ekoko Clesh  
+⏱️ **Duration:** 1 hour 19 minutes  
+🎯 **Type:** Hands-On Lab - Live Problem Solving
+
+**Key Topics:**
+- Setting up and cloning Task Manager demo repository
+- Understanding bugs through code investigation
+- Python string behavior (empty vs. whitespace)
+- Four-part task framework (goal, context, constraint, done when)
+- Writing effective task briefs for AI agents
+- Demonstrating bad prompts vs. good prompts
+- AI agent workflow (plan first, then implement)
+- Code review and verification
+- Running tests to validate fixes
+- Complete practical workflow example
+- Working with services.py, validator.py, test_services.py
+
+**Learning Outcome:** Master the complete workflow of identifying bugs, writing clear instructions, reviewing AI-generated code, and verifying solutions work correctly
+
+📄 **[Read Full Summary](Session-XIII_Practical-Context-Engineering-Lab.md)**
+
+* * *
+
+### **Session XIV: AI-First SDLC - Deployment & Operations**
+📅 **December 1, 2026 at 15:40 (UTC)**  
+👨‍🏫 **Presenter:** Seth Odhiambo Onyango (Nairobi, Kenya)  
+⏱️ **Duration:** 1 hour 24 minutes  
+🎯 **Type:** Theory & Framework - Deployment Architecture
+
+**Key Topics:**
+- Traditional SDLC vs. AI-First SDLC (waterfall vs. feedback loop)
+- Probabilistic nature of AI systems
+- Eight dimensions of Prototype vs. Production
+- Voice agent architecture and components
+- Three required environments (local, staging, production)
+- Responsible release process (pre-checks, canary rollout, health checks)
+- Six common failure modes and how to handle each
+- Security and privacy best practices
+- Two types of metrics (operational and quality)
+- Cost management and runaway loop prevention
+- Seven-step improvement cycle (collect, analyze, hypothesize, intervene, test, deploy, monitor)
+- Decision framework (continue, investigate, revise, rollback)
+- Real-world incident response (booking tool case study)
+- Post-incident reviews and learning
+
+**Learning Outcome:** Understand how to take AI systems from prototype to reliable production service, monitor effectively, design for failure, and make data-driven decisions based on production evidence
+
+📄 **[Read Full Summary](Session-XIV_AI-First-SDLC-Deployment-Operations.md)**
+
+* * *
+
 ## 📊 Program Structure at a Glance
 
 | Session | Topic | Type | Status |
@@ -301,6 +354,8 @@ This index provides quick navigation to all session summaries, including date, t
 | X | Debugging in Agentic Systems | Theory | ✅ Complete |
 | XI | Practical Debugging Lab | Hands-On | ✅ Complete |
 | XII | Context Engineering & Codebases | Hands-On | ✅ Complete |
+| XIII | Practical Context Engineering Lab | Hands-On | ✅ Complete |
+| XIV | AI-First SDLC: Deployment & Operations | Theory | ✅ Complete |
 
 * * *
 

@@ -52,17 +52,14 @@ November 24, 2026 at 18:30 GMT+3 with Shakila Alam
 
 ### [Session XII: Theory Context Engineering & Large Codebases](sessions/session-12.qmd)
 
-November 25, 2026 at 18:30 GMT+3 with Ekoko Clesh
+November 25 and 30th, 2026 at 18:30 GMT+3 with Ekoko Clesh
 
-### [Session XII: Practical Context Engineering & Large Codebases]()
 
-November 30, 2026 at 18:30 GMT+3 with Ekoko Clesh
-
-### [Session XIII: AI-First SDLC: Deployment & Operations]()
+### [Session XIII: AI-First SDLC: Deployment & Operations](sessions/session-13.qmd)
 
 December 01, 2026 at 18:30 GMT+3 with Seth Odiambo
 
-### [Session XIV: Practical AI-First SDLC: Deployment & Operations]()
+### [Session XIV: Practical AI-First SDLC: Deployment & Operations](sessions/session-14.qmd)
 
 December 02, 2026 at 18:30 GMT+3 with Seth Odiambo
 
