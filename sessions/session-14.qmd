@@ -1,0 +1,30 @@
+---
+title: "Session XIV: AI-First SDLC - Deployment & Operations"
+---
+
+[← All session summaries](../sessions.qmd) · [← Previous: Session XIII](session-13.qmd)
+
+**Date:** December 1, 2026 at 15:40 UTC · **Presenter:** Seth Odhiambo Onyango (Kenya) · **Type:** Theory & Framework (1 hour 24 minutes)
+
+## What we covered
+
+- **Traditional vs. AI-First SDLC** - Waterfall vs. feedback loop
+- **Why AI is probabilistic** - Same input, different outputs; no code changed but quality dropped
+- **Prototype vs. Production** - Eight critical dimensions of difference
+- **Voice agent architecture** - User audio → ASR → Orchestration → LLM → Tools → TTS
+- **Three required environments** - Local (fake data), Staging (real data), Production (real users)
+- **Responsible release process** - Pre-release checks, canary rollout, health checks
+- **Six failure modes** - LLM unavailable, latency, malformed output, API failure, injection, handoff
+- **Security & privacy** - Secrets, access control, data minimization, disclosure
+- **Two metric types** - Operational (is it working?) vs. Quality (is it working well?)
+- **Seven-step improvement cycle** - Collect, analyze, hypothesize, intervene, test, deploy, monitor
+- **Decision framework** - Continue, Investigate, Revise, or Rollback
+- **Real incident** - Booking tool case study showing professional response
+
+## Key insight
+
+> Deployment is not done. It's just the beginning of operations. Production is not a bigger demo—it's a different obligation. AI fails silently: monitor output quality, not just uptime.
+
+::: {.recording-cta}
+[Watch the recording](https://drive.google.com/drive/folders/1V61sL0zoUn0w0_hpfqACW8BueSjfsFl_?usp=sharing){.btn .btn-primary .btn-lg target="_blank"}
+:::

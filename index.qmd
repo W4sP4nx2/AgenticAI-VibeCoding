@@ -76,15 +76,15 @@ Link for the coding materials (this is a zip file to be downloaded): [Coding-mat
 What is the difference of a prompt and a agentic scheme? How can agents take their own decision? What are the ways to organize and plan the use of agents for a task driven approach? What are the most common ways to set up agents and config the environment? 
 These and more answers in our class. You can watch the Theorical Session in our recordings. 
 
-Forms given in Class: [Session 1 feedback: How AI agents think and act](https://docs.google.com/forms/d/11OjxCXNignMPoYWbO-q4OwjWOzmvJbCAkEXRaffv5w8/viewform?ts=6af86790&edit_requested=true)
+Forms given in Class: [Session 1 feedback: How AI agents think and act](https://docs.google.com/forms/d/11OjxCXNignMPoYWbO-q4OwjWOzmvJbCAkEXRaffv5w8/viewform?ts=6af86790&edit_requested=true){.btn .btn-primary target="_blank"}
 
-[First Session Slides](materials/deck-Alan-Al-Jammoor.pdf)
+[First Session Slides](materials/deck-Alan-Al-Jammoor.pdf){.btn .btn-primary target="_blank"}
 
-[Reading list](materials/reading-list-Alan-Al-Jammoor.html)
+[Reading list](materials/reading-list-Alan-Al-Jammoor.html){.btn .btn-primary target="_blank"}
 
-[How Agent Works](materials/agent-step-by-step.html)
+[How Agent Works](materials/agent-step-by-step.html){.btn .btn-primary target="_blank"}
 
-[How an AI Agent Works](materials/agent-step-by-step-Alan-Al-Jamoor.html)
+[How an AI Agent Works](materials/agent-step-by-step-Alan-Al-Jamoor.html){.btn .btn-primary target="_blank"}
 
 
 ### Session VIII and IX: Managing Multi-Agent Teams
@@ -97,36 +97,61 @@ Supervise an agent team through typed handoffs, scoped tools, independent checks
 
 [Slides](materials/s5-slides.html){.btn .btn-primary}
 [Flashcards Study](materials/s5-flashcards.html){.btn .btn-primary}
-[Reading List]()
+[Reading List](){.btn .btn-primary target="_blank"}
 
 
-### Class X and XI: Debugging in the Agentic Age
+### Session X & XI: Debugging in the Agentic Age
 
-**Presenter:** Shakila Alam, 
+**Presenter:** Shakila Alam Aishy
 
-Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
+Learn systematic debugging of AI-generated code. Session X covers four reasons AI code breaks and audit frameworks. Session XI is a live debugging lab fixing a real broken donation page, demonstrating security vulnerabilities and proper recovery techniques.
 
 [Github Repository](https://github.com/shakila-alam-aishy/Debugging-in-the-Agentic-Age_UNDP){.btn .btn-primary}
 
-### Class XII and XIII: Context Engineering & Large Codebases
+[Session X Summary](Session_Summaries/Session-X_Debugging-in-Agentic-Cage.md){.btn .btn-outline-primary}
 
-**Presenter:** Ekoko Clesh, **Status:** 25/11 and 30/11 **Roadmap session:** S6
+[Session XI Summary](Session_Summaries/Session-XI_Practical-Debugging-Lab.md){.btn .btn-outline-primary}
 
-Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
+### Session XII: Context Engineering & Large Codebases
 
-### Class 9: AI-First SDLC: Deployment & Operations
+**Presenter:** Ekoko Clesh  · **Date:** November 25, 2026
 
-**Presenter:** Seth Odhiambo, **Status:** Confirmed **Roadmap session:** S6
+Practical hands-on lab on making AI agents work effectively in real software projects. Learn to map repositories, write effective agent instructions, review AI-generated code safely, and use reusable project rules (agents.md). Includes real example of building a task manager web application.
 
-Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
+[Session XII Summary](Session_Summaries/Session-XII_Context-Engineering-Large-Codebases.md){.btn .btn-primary target="_blank"}
 
-### Class 10: Capstone: Building an Autonomous Micro-Product
+[GitHub Repository](https://github.com/Ekoko-Clesh/context-engineering-large-codebases){.btn .btn-primary target="_blank"}
+
+### Session XIII: Practical Context Engineering Lab
+
+**Presenter:** Ekoko Clesh · **Date:** November 30, 2026
+
+Live hands-on problem-solving session. Debug a real application (Task Manager), write clear task briefs using the four-part framework, and work with AI agents to fix the bug. Learn the complete workflow from understanding code to verifying solutions work correctly.
+
+[Session XIII Summary](Session_Summaries/Session-XIII_Practical-Context-Engineering-Lab.md){.btn .btn-primary target="_blank"}
+
+### Session XIV: AI-First SDLC - Deployment & Operations
+
+**Presenter:** Seth Odhiambo Onyango (Nairobi, Kenya) · **Date:** December 1, 2026
+
+Comprehensive framework for taking AI systems from prototype to reliable production service. Learn the AI-first SDLC, voice agent architecture, three required environments, responsible release processes, failure handling, security practices, monitoring strategies, and decision-making frameworks. Includes real incident case study and practical patterns.
+
+[Session XIV Summary](Session_Summaries/Session-XIV_AI-First-SDLC-Deployment-Operations.md){.btn .btn-primary target="_blank"}
+
+[Presentation](materials/AI_First_SDLC_Presentation_Seth_Odiambo.pdf){.btn .btn-primary target="_blank"}
+
+[Notebook](materials/Seth_real_llm_monitoring_lab.ipynb_Seth){.btn .btn-primary target="_blank"}
+
+[Google Colab](https://colab.research.google.com/drive/1o4QXM8OcxdkEbBdflrA_tHuESqo_UYYA){.btn .btn-primary target="_blank"}
+
+
+### Session XV: Capstone: Building an Autonomous Micro-Product
 
 **Presenter:** Serra Tosun, **Status:** Confirmed **Roadmap session:** S6
 
 Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
 
-### Class 11: Practical Applications and Use Cases
+### Session XVI: Practical Applications and Use Cases
 
 **Presenter:** Nouran Mansour, **Status:** Confirmed **Roadmap session:** S6
 

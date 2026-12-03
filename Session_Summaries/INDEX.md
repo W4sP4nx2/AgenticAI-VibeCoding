@@ -186,36 +186,155 @@ This index provides quick navigation to all session summaries, including date, t
 * * *
 
 ### **Session IX: Practical Multi-Agents Orchestration**
-📅 **November 17, 2026 at 18:30**  
-👨‍🏫 **Presenter:** Lwin Ravendo  
-⏱️ **Duration:** 60-90 minutes  
-🎯 **Type:** Hands-On Lab
+📅 **November 17, 2026 at 15:35 (UTC)**  
+👨‍🏫 **Presenter:** Lwin Ravendo (Frontier Tech Leader, UN Volunteer, Agentic AI Trainer)  
+⏱️ **Duration:** 1 hour 37 minutes  
+🎯 **Type:** Hands-On Lab - Multi-Agent System Development
 
-**Topics:** (Transcript not yet summarized)
-- Building multi-agent systems in practice
-- Inter-agent communication
-- Quality gates and verification between agents
-- Deployment of multi-agent applications
-- Scaling considerations
+**Key Topics:**
+- Agentic AI anatomy and loop structure
+- Agent architectures (independent, decentralized, centralized, hybrid)
+- Quro IDE features and multi-agent workflows
+- Multi-session management and parallel development
+- Context window expansion (8K → 1M-10M tokens)
+- Real cloud-native architecture project
+- Error handling & recovery with git
+- Cost management and token economics
+- Production deployment workflow
 
-🔗 *Summary to be added*
+**Learning Outcome:** Master multi-agent orchestration, understand Quro environment, coordinate parallel development tasks, manage token costs effectively
+
+📄 **[Read Full Summary](Session-IX_Practical-Multi-Agents-Orchestration.md)**
 
 * * *
 
-### **Session X: Capstone Project - Building Autonomous Micro Products**
-📅 **TBD (Week 4-5)**  
-👨‍🏫 **Presenter:** TBD  
-⏱️ **Duration:** TBD  
-🎯 **Type:** Final Project + Showcase
+### **Session X: Debugging in the Agentic Cage**
+📅 **November 23, 2026 at 15:42 (UTC)**  
+👩‍🏫 **Presenter:** Shakila Alam Aishy (CS Student, Elite Research Lab Intern)  
+⏱️ **Duration:** 43 minutes 35 seconds  
+🎯 **Type:** Theory & Debugging Principles
 
-**Topics:** (Transcript not yet summarized)
-- Capstone project definition
-- Combining all learned concepts
-- Building production-ready autonomous systems
-- Deployment and operations
-- Project showcase and community feedback
+**Key Topics:**
+- Three critical AI characteristics (autonomous loops, speed vs. quality, confidence bias)
+- Four reasons AI code breaks (float context, dependencies, shallow validation, regression)
+- Code audit framework and verification checklists
+- Error types and their detection
+- High-signal context and effective prompting
+- Endless loop problem and the Stop Rule
+- Safety nets: atomic checkpoints, diff inspection, experimental branches
+- Git recovery commands
+- Regression testing framework
+- Technical debt management
+- Real-world donation page case study
+- Seven-step debugging pipeline
 
-🔗 *Summary to be added*
+**Learning Outcome:** Master systematic debugging of AI-generated code, understand failure modes, provide effective context, maintain control over AI development
+
+📄 **[Read Full Summary](Session-X_Debugging-in-Agentic-Cage.md)**
+
+* * *
+
+### **Session XI: Practical Debugging Lab**
+📅 **November 24, 2026 at 15:44 (UTC)**  
+👩‍🏫 **Presenter:** Shakila Alam Aishy  
+⏱️ **Duration:** 56 minutes 10 seconds  
+🎯 **Type:** Hands-On Lab - Live Debugging Exercise
+
+**Key Topics:**
+- Live reproduction of broken donation page
+- Initial assessment and test execution
+- Detailed code audit (four key questions)
+- Security findings (hardcoded keys, exposed credentials, logging issues)
+- Network traffic analysis with browser DevTools
+- Weak vs. strong prompts comparison
+- Identifying code issues (validation, error display, duplication)
+- Git recovery and rollback techniques
+- Secure API key management with .env files
+- Complete git workflow (staging, committing, pushing)
+- Testing and validation procedures
+- Complete debugging checklist
+
+**Learning Outcome:** Apply systematic debugging techniques to real-world broken code, understand security implications, master proper git workflow, test thoroughly
+
+📄 **[Read Full Summary](Session-XI_Practical-Debugging-Lab.md)**
+
+* * *
+
+### **Session XII: Context Engineering & Large Codebases**
+📅 **November 25, 2026 at 15:39 (UTC)**  
+👨‍🏫 **Presenter:** Ekoko Clesh (Based in Mozambique)  
+⏱️ **Duration:** 1 hour 30 minutes  
+🎯 **Type:** Hands-On Lab - Real Project Work
+
+**Key Topics:**
+- AI Coding Agent vs. Chat Assistant (capabilities gap)
+- Why large codebases are hard (structure, history, boundaries, evidence)
+- Bad prompts vs. good prompts (context matters)
+- Four parts of effective tasks (goal, context, constraint, done when)
+- Repository mapping (entry points, components, data flow)
+- Creating agents.md for reusable project rules
+- Six-step AI-assisted workflow (Explore → Plan → Approve → Edit → Test → Review)
+- Evaluating AI changes (four critical questions)
+- Real example: Building task manager web application
+- SWE Bench and AI evaluation benchmarks
+- Code review best practices
+
+**Learning Outcome:** Master working with AI agents on existing codebases, write effective task briefs, evaluate AI-generated code safely, create reusable project instructions
+
+📄 **[Read Full Summary](Session-XII_Context-Engineering-Large-Codebases.md)**
+
+* * *
+
+### **Session XIII: Practical Context Engineering Lab**
+📅 **November 30, 2026 at 15:45 (UTC)**  
+👨‍🏫 **Presenter:** Ekoko Clesh  
+⏱️ **Duration:** 1 hour 19 minutes  
+🎯 **Type:** Hands-On Lab - Live Problem Solving
+
+**Key Topics:**
+- Setting up and cloning Task Manager demo repository
+- Understanding bugs through code investigation
+- Python string behavior (empty vs. whitespace)
+- Four-part task framework (goal, context, constraint, done when)
+- Writing effective task briefs for AI agents
+- Demonstrating bad prompts vs. good prompts
+- AI agent workflow (plan first, then implement)
+- Code review and verification
+- Running tests to validate fixes
+- Complete practical workflow example
+- Working with services.py, validator.py, test_services.py
+
+**Learning Outcome:** Master the complete workflow of identifying bugs, writing clear instructions, reviewing AI-generated code, and verifying solutions work correctly
+
+📄 **[Read Full Summary](Session-XIII_Practical-Context-Engineering-Lab.md)**
+
+* * *
+
+### **Session XIV: AI-First SDLC - Deployment & Operations**
+📅 **December 1, 2026 at 15:40 (UTC)**  
+👨‍🏫 **Presenter:** Seth Odhiambo Onyango (Nairobi, Kenya)  
+⏱️ **Duration:** 1 hour 24 minutes  
+🎯 **Type:** Theory & Framework - Deployment Architecture
+
+**Key Topics:**
+- Traditional SDLC vs. AI-First SDLC (waterfall vs. feedback loop)
+- Probabilistic nature of AI systems
+- Eight dimensions of Prototype vs. Production
+- Voice agent architecture and components
+- Three required environments (local, staging, production)
+- Responsible release process (pre-checks, canary rollout, health checks)
+- Six common failure modes and how to handle each
+- Security and privacy best practices
+- Two types of metrics (operational and quality)
+- Cost management and runaway loop prevention
+- Seven-step improvement cycle (collect, analyze, hypothesize, intervene, test, deploy, monitor)
+- Decision framework (continue, investigate, revise, rollback)
+- Real-world incident response (booking tool case study)
+- Post-incident reviews and learning
+
+**Learning Outcome:** Understand how to take AI systems from prototype to reliable production service, monitor effectively, design for failure, and make data-driven decisions based on production evidence
+
+📄 **[Read Full Summary](Session-XIV_AI-First-SDLC-Deployment-Operations.md)**
 
 * * *
 
@@ -231,8 +350,12 @@ This index provides quick navigation to all session summaries, including date, t
 | VI | Agents Mechanisms | Theory | ✅ Complete |
 | VII | Agents Practical Lab | Hands-On | ✅ Complete |
 | VIII | Multi-Agents Orchestration | Theory | ✅ Complete |
-| IX | Multi-Agents Practical | Hands-On | 🔄 Scheduled |
-| X | Capstone Project | Capstone | 🔄 Scheduled |
+| IX | Multi-Agents Practical | Hands-On | ✅ Complete |
+| X | Debugging in Agentic Systems | Theory | ✅ Complete |
+| XI | Practical Debugging Lab | Hands-On | ✅ Complete |
+| XII | Context Engineering & Codebases | Hands-On | ✅ Complete |
+| XIII | Practical Context Engineering Lab | Hands-On | ✅ Complete |
+| XIV | AI-First SDLC: Deployment & Operations | Theory | ✅ Complete |
 
 * * *
 
